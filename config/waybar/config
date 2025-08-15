@@ -1,0 +1,20 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 34,
+  "modules-left": ["hyprland/workspaces", "hyprland/window"],
+  "modules-center": ["clock"],
+  "modules-right": ["custom/wlogout", "custom/rofi", "tray"],
+
+  "custom/wlogout": {
+    "format": "⏻",
+    "on-click": "wlogout",
+    "tooltip": "Log out of the session"
+  },
+
+  "custom/rofi": {
+    "format": "",
+    "on-click": "rofi -show drun",
+    "tooltip": "Open application launcher"
+  }
+}

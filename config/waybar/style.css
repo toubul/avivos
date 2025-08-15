@@ -1,0 +1,34 @@
+* {
+  font-family: "Font Awesome 6 Free", "JetBrains Mono", monospace;
+  font-size: 14px;
+}
+
+#waybar {
+  padding: 8px;
+  background: rgba(0, 0, 0, 0.5);
+  color: #ffffff;
+  border-radius: 0 0 12px 12px;
+}
+
+#clock {
+  font-weight: bold;
+}
+
+#battery {
+  color: #98c379;
+}
+
+#hyprland-workspaces{
+  color: #ffffff;
+}
+
+#custom-wlogout, #custom-rofi {
+  padding: 5px;
+  /* border-radius: 8px; */
+  /* background-color: #282c34; */
+  color: #ffffff;
+}
+
+#custom-wlogout:hover, #custom-rofi:hover {
+  background-color: #3a3f4b;  
+}
